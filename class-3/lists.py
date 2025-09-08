@@ -1,0 +1,6 @@
+l = list(range(1,11))
+l.remove (5)
+l.reverse()
+l.insert(5, 5)
+l.reverse()
+print(l)
